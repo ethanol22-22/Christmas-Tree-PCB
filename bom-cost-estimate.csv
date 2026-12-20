@@ -1,0 +1,11 @@
+Designator,Value / Part,Footprint,Matched Part #,Manufacturer,JLCPCB Part #,Lib Type,Qty,Total Price ($),Product Link,Warning
+C1,0.01uf,C_Disc_D7.5mm_W2.5mm_P5.00mm,FG18C0G1H103JNT06,TDK,C1620112,Extended,5,1.9555,https://jlcpcb.com/partdetail/TDK-FG18C0G1H103JNT06/C1620112,"Comment (FG18C0G1H103JNT06) does not match BOM (0.01uf)"
+C2,1uf,CP_Radial_D5.0mm_P2.00mm,ESK105M100AC3FA,KEMET,C1019533,Extended,5,0.9765,https://jlcpcb.com/partdetail/KEMET-ESK105M100AC3FA/C1019533,
+"D1,D10,D2,D3,D4,D5,D6,D7,D8,D9",LED,LED_D3.0mm,204-10SDRD/S530-A3-L,Everlight Elec,C84774,Extended,52,1.7368,https://jlcpcb.com/partdetail/EverlightElec-204_10SDRD_S530_A3L/C84774,
+J1,Conn_01x02_Socket,PinHeader_1x02_P2.54mm_Vertical,2.54-1*2P母,BOOMELE(Boom Precision Elec),C49661,Extended,9,0.5805,https://jlcpcb.com/partdetail/50669-2_54_1_2P/C49661,
+R1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,SQPW101R0J,TE Connectivity,C1364822,Extended,5,3.5740,https://jlcpcb.com/partdetail/TEConnectivity-SQPW101R0J/C1364822,"Matched to 1 ohm 10W resistor instead of 1k ohm"
+R2,470,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,10D470K,RUILON(Shenzhen Ruilongyuan Elec),C26870,Extended,5,0.8125,https://jlcpcb.com/partdetail/27618-10D470K/C26870,"Unconfirmed; matched to varistor instead of 470 ohm resistor"
+RV1,50k,Potentiometer_Vishay_T93YA_Vertical,3296W-503,BAOTER,C48641781,Extended,5,0.8540,https://jlcpcb.com/partdetail/BAOTER-3296W503/C48641781,
+U1,NE555P,DIP-8_W7.62mm,NE555P,Texas Instruments,C46749,Extended,5,1.2320,https://jlcpcb.com/partdetail/TexasInstruments-NE555P/C46749,
+U2,4017,DIP-16_W7.62mm,CD40175BE,Texas Instruments,C105634,Extended,5,9.3210,https://jlcpcb.com/partdetail/TexasInstruments-CD40175BE/C105634,"Matched to quad D-type flip-flop (CD40175BE) instead of 4017 decade counter"
+TOTAL,,,,,,,,21.0428,,
